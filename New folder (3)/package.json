@@ -1,0 +1,37 @@
+{
+  "name": "professional-portfolio",
+  "version": "1.0.0",
+  "description": "A modern, clean, white-themed portfolio website for developers, designers, and freelancers",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "start:node": "npx http-server",
+    "minify:css": "npx cssnano css/styles.css -o css/styles.min.css",
+    "minify:js": "npx uglify-js js/script.js -o js/script.min.js",
+    "build": "npm run minify:css && npm run minify:js",
+    "deploy": "netlify deploy",
+    "test": "echo \"No tests configured yet\""
+  },
+  "keywords": [
+    "portfolio",
+    "web developer",
+    "designer",
+    "freelancer",
+    "professional",
+    "responsive",
+    "modern",
+    "html5",
+    "css3",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "cssnano": "^5.0.0",
+    "http-server": "^14.1.1",
+    "uglify-js": "^3.15.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
